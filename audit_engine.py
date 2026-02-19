@@ -19,11 +19,11 @@ def load_api_key() -> str:
 
 
 def main() -> None:
-    """Send a test prompt to Gemini 1.5 Flash and print the response."""
+    """Send a test prompt to Gemini 2.5 Flash and print the response."""
     client = genai.Client(api_key=load_api_key())
 
     prompt = "Explain the concept of an AI Agent in one sentence"
-    print("Sending prompt to Gemini 1.5 Flash...", end=" ")
+    print("Sending prompt to Gemini 2.5 Flash...", end=" ")
 
     try:
         response = client.models.generate_content(
